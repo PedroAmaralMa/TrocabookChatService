@@ -29,7 +29,9 @@ O `TrocabookChatService` viabiliza negociacoes instantaneas e sincronizadas entr
 
 
 
-https://github.com/user-attachments/assets/cfc32c2f-84ae-4fe2-9996-52a36f1fd7e8
+
+
+https://github.com/user-attachments/assets/941faddc-1306-4d65-a4b5-1f01a55709df
 
 
 
@@ -37,7 +39,9 @@ https://github.com/user-attachments/assets/cfc32c2f-84ae-4fe2-9996-52a36f1fd7e8
 
 
 
-https://github.com/user-attachments/assets/e590fafd-83e9-405e-a4df-07dbffde7fcf
+
+
+https://github.com/user-attachments/assets/75a29743-262f-4528-91bc-641a2fa556e5
 
 
 
